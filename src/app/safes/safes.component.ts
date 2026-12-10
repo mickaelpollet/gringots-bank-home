@@ -1,11 +1,13 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { Safe } from '../interfaces/safe.ifc';
 import { SafesService } from '../safes.service';
 
 @Component({
-  selector: 'app-safes',
-  templateUrl: './safes.component.html',
-  styleUrls: ['./safes.component.css']
+    selector: 'app-safes',
+    templateUrl: './safes.component.html',
+    styleUrls: ['./safes.component.css'],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class SafesComponent implements OnInit {
 

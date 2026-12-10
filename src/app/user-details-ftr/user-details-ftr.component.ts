@@ -1,4 +1,4 @@
-import { Component, OnInit, Input } from '@angular/core';
+import { Component, OnInit, Input, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { Location } from '@angular/common';
 
@@ -9,9 +9,11 @@ import { UsersService }     from '../users.service';
 import { User } from '../interfaces/user.ifc';
 
 @Component({
-  selector: 'app-user-details-ftr',
-  templateUrl: './user-details-ftr.component.html',
-  styleUrls: ['./user-details-ftr.component.css']
+    selector: 'app-user-details-ftr',
+    templateUrl: './user-details-ftr.component.html',
+    styleUrls: ['./user-details-ftr.component.css'],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class UserDetailsFtrComponent implements OnInit {
 

@@ -1,4 +1,4 @@
-import { Component, OnInit, Input } from '@angular/core';
+import { Component, OnInit, Input, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { Location } from '@angular/common';
 
@@ -9,9 +9,11 @@ import { SafesService }  from '../safes.service';
 import { Safe } from '../interfaces/safe.ifc';
 
 @Component({
-  selector: 'app-safe-details-ftr',
-  templateUrl: './safe-details-ftr.component.html',
-  styleUrls: ['./safe-details-ftr.component.css']
+    selector: 'app-safe-details-ftr',
+    templateUrl: './safe-details-ftr.component.html',
+    styleUrls: ['./safe-details-ftr.component.css'],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class SafeDetailsFtrComponent implements OnInit {
 

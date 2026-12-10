@@ -9,9 +9,10 @@ import { SafesService }  from '../safes.service';
 import { Safe } from '../interfaces/safe.ifc';
 
 @Component({
-  selector: 'app-safe-details-ftr',
-  templateUrl: './safe-details-ftr.component.html',
-  styleUrls: ['./safe-details-ftr.component.css']
+    selector: 'app-safe-details-ftr',
+    templateUrl: './safe-details-ftr.component.html',
+    styleUrls: ['./safe-details-ftr.component.css'],
+    standalone: false
 })
 export class SafeDetailsFtrComponent implements OnInit {
 

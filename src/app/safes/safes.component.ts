@@ -3,9 +3,10 @@ import { Safe } from '../interfaces/safe.ifc';
 import { SafesService } from '../safes.service';
 
 @Component({
-  selector: 'app-safes',
-  templateUrl: './safes.component.html',
-  styleUrls: ['./safes.component.css']
+    selector: 'app-safes',
+    templateUrl: './safes.component.html',
+    styleUrls: ['./safes.component.css'],
+    standalone: false
 })
 export class SafesComponent implements OnInit {
 

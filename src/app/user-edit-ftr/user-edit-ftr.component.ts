@@ -2,9 +2,10 @@ import { Component, OnInit, Input } from '@angular/core';
 import { User } from '../interfaces/user.ifc';
 
 @Component({
-  selector: 'app-user-edit-ftr',
-  templateUrl: './user-edit-ftr.component.html',
-  styleUrls: ['./user-edit-ftr.component.css']
+    selector: 'app-user-edit-ftr',
+    templateUrl: './user-edit-ftr.component.html',
+    styleUrls: ['./user-edit-ftr.component.css'],
+    standalone: false
 })
 export class UserEditFtrComponent implements OnInit {
 

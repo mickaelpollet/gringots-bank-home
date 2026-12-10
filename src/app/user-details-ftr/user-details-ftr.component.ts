@@ -9,9 +9,10 @@ import { UsersService }     from '../users.service';
 import { User } from '../interfaces/user.ifc';
 
 @Component({
-  selector: 'app-user-details-ftr',
-  templateUrl: './user-details-ftr.component.html',
-  styleUrls: ['./user-details-ftr.component.css']
+    selector: 'app-user-details-ftr',
+    templateUrl: './user-details-ftr.component.html',
+    styleUrls: ['./user-details-ftr.component.css'],
+    standalone: false
 })
 export class UserDetailsFtrComponent implements OnInit {
 

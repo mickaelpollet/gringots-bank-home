@@ -9,9 +9,10 @@ import { UsersService }     from '../users.service';
 import { User } from '../interfaces/user.ifc';
 
 @Component({
-  selector: 'app-user-search',
-  templateUrl: './user-search.component.html',
-  styleUrls: ['./user-search.component.css']
+    selector: 'app-user-search',
+    templateUrl: './user-search.component.html',
+    styleUrls: ['./user-search.component.css'],
+    standalone: false
 })
 export class UserSearchComponent implements OnInit {
 

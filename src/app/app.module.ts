@@ -1,7 +1,7 @@
 import { BrowserModule } from '@angular/platform-browser';
 import { NgModule } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { HttpClientModule }    from '@angular/common/http';
+import { provideHttpClient, withInterceptorsFromDi }    from '@angular/common/http';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
@@ -19,33 +19,23 @@ import { HttpClientInMemoryWebApiModule } from 'angular-in-memory-web-api';
 import { InMemoryDataService }  from './in-memory-data.service';
 import { UserSearchComponent } from './user-search/user-search.component';
 
-@NgModule({
-  declarations: [
-    AppComponent,
-    LoginComponent,
-    SafesComponent,
-    UsersComponent,
-    UserDetailsFtrComponent,
-    UserEditFtrComponent,
-    MessagesComponent,
-    DashboardComponent,
-    SafeDetailsFtrComponent,
-    UserSearchComponent
-  ],
-  imports: [
-    BrowserModule,
-    AppRoutingModule,
-    FormsModule,
-    HttpClientModule,
-
-    // The HttpClientInMemoryWebApiModule module intercepts HTTP requests
-    // and returns simulated server responses.
-    // Remove it when a real server is ready to receive requests.
-    HttpClientInMemoryWebApiModule.forRoot(
-      InMemoryDataService, { dataEncapsulation: false }
-    )
-  ],
-  providers: [],
-  bootstrap: [AppComponent]
-})
+@NgModule({ declarations: [
+        AppComponent,
+        LoginComponent,
+        SafesComponent,
+        UsersComponent,
+        UserDetailsFtrComponent,
+        UserEditFtrComponent,
+        MessagesComponent,
+        DashboardComponent,
+        SafeDetailsFtrComponent,
+        UserSearchComponent
+    ],
+    bootstrap: [AppComponent], imports: [BrowserModule,
+        AppRoutingModule,
+        FormsModule,
+        // The HttpClientInMemoryWebApiModule module intercepts HTTP requests
+        // and returns simulated server responses.
+        // Remove it when a real server is ready to receive requests.
+        HttpClientInMemoryWebApiModule.forRoot(InMemoryDataService, { dataEncapsulation: false })], providers: [provideHttpClient(withInterceptorsFromDi())] })
 export class AppModule { }

@@ -97,18 +97,6 @@
             ],
             "scripts": []
           }
-        },
-        "e2e": {
-          "builder": "@angular-devkit/build-angular:protractor",
-          "options": {
-            "protractorConfig": "e2e/protractor.conf.js",
-            "devServerTarget": "gringots-bank-home:serve"
-          },
-          "configurations": {
-            "production": {
-              "devServerTarget": "gringots-bank-home:serve:production"
-            }
-          }
         }
       }
     }

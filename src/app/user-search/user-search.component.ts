@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { Observable, Subject } from 'rxjs';
 import { debounceTime, distinctUntilChanged, switchMap } from 'rxjs/operators';
 
@@ -12,6 +12,7 @@ import { User } from '../interfaces/user.ifc';
     selector: 'app-user-search',
     templateUrl: './user-search.component.html',
     styleUrls: ['./user-search.component.css'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class UserSearchComponent implements OnInit {

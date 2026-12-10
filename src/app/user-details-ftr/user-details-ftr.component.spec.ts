@@ -1,4 +1,4 @@
-import { async, ComponentFixture, TestBed } from '@angular/core/testing';
+import { ComponentFixture, TestBed, waitForAsync } from '@angular/core/testing';
 
 import { UserDetailsFtrComponent } from './user-details-ftr.component';
 
@@ -6,7 +6,7 @@ describe('UserDetailsFtrComponent', () => {
   let component: UserDetailsFtrComponent;
   let fixture: ComponentFixture<UserDetailsFtrComponent>;
 
-  beforeEach(async(() => {
+  beforeEach(waitForAsync(() => {
     TestBed.configureTestingModule({
       declarations: [ UserDetailsFtrComponent ]
     })
